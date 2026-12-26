@@ -1,0 +1,19 @@
+# The Newman phase conjecture: what is true, how fast, and where it fails
+
+- Version 3, published on Zenodo on 2026-12-22
+- DOI of this version: [10.5281/zenodo.25545877](https://doi.org/10.5281/zenodo.25545877)
+- DOI of all versions: [10.5281/zenodo.25421860](https://doi.org/10.5281/zenodo.25421860)
+- License: CC BY 4.0
+
+## Files
+
+| File | Bytes | SHA-256 | Same file as on Zenodo |
+|---|---:|---|---|
+| `newman_phase_note.pdf` | 799,048 | `43c2fbf0b331a855460c37f2eff746e46f0d22adcd06d773656969e970eeeba8` | yes |
+| `work_package_newman_phase.zip` | 1,829,864 | `2a27c1dc1d0fe0a4a40ba97828a0377af5d6ac2383726a22a163f2cfc8ddd549` | no: mentions of a time zone or a zone offset were changed to UTC in 15 of its 107 files (md5 on Zenodo: 5d70f640e7486809a4abfbdbb7620e8b) |
+
+## Description, copied from the Zenodo record
+
+<p>Mohan (2025) conjectured that if a non-negative amplitude profile m is sampled at N points, given the Newman phases πk²/N and sent through an inverse discrete Fourier transform, the modulus of the output reproduces the samples of m in reversed order, uniformly as N → ∞, for a dense set of smooth m, and that the phase is unique up to an additive constant. We settle the conjecture. As printed it fails for every m ≠ 0, because of the factor 1/N. With the factor 1/√N and even N it holds for every m on the circle with absolutely summable Fourier series, with an explicit bound, and the error is of exact order 1/N² for smooth positive non-constant m. If m &gt; 0 has k − 1 continuous derivatives and is piecewise k + 2 times continuously differentiable on the circle with finitely many pieces, and its k-th derivative jumps at some of the break points, k = 2 or 3, the order is exactly N^(−k/2). For twice continuously differentiable m on [−π, π] and even N the largest error tends to half of |m(−π) − m(π)|, so no set of smooth profiles on [−π, π] that is dense in the sup norm can work. For odd N it tends to (m(−π) + m(π))/2, and the phase πk(k+1)/N repairs this on the circle. The phase is far from unique. We characterize all phases that work for all profiles, and prove uniqueness, up to a constant and o(1), when one phase is required to have error o(1/N) on five explicit profiles at once.</p>
+<p>New in version 3: answers to open questions of version 2, with the full proofs in a supplement. For even N the limit also holds for every continuous m ≥ 0 of bounded variation, so an absolutely summable Fourier series is not necessary. For even N and the profiles 3/2 + |sin t|³ and 3/2 + sin t |sin t| the error times N^(3/2), respectively N, converges, to 4√2 π and to a number between 2.2996452642 and 2.2996452643. The terms of order 1/√N after the two limits for profiles on [−π, π] are determined (for even N when the end values differ, for odd N when they are not both 0), and so is, for even N and smooth positive m, the term of order 1/N⁴ when the leading coefficient is largest in modulus at a single point, which may lie off the grid, and its second derivative is not zero there. For odd N the phase πk(k+1)/N does not have the best constant for the five profiles. No statement of version 2 was found to be wrong.</p>
+<p>The proofs of version 1 were produced with Claude Fable 5.2 (Anthropic) in working sessions directed by the author; the additions of version 2 come from Claude Opus 5.5, with Claude Sonnet 5.5 and Claude Fable 5.2 as readers. The new results of version 3 come from Claude Fable 5.2 and were refereed by Claude Opus 5.5, which added two of them; the text of version 3 was written by Claude Opus 5.6. A fresh session of Claude Opus 5.6, the same model as the writer of version 3, derived the new proofs again and found no wrong step; its nine corrections of the text are entered. The paper says which model did what. No specialist has read the proofs yet. The archive holds the paper, the supplement, the scripts and their saved outputs; every computed number can be rerun.</p>

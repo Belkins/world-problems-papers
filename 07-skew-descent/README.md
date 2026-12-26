@@ -1,0 +1,23 @@
+# A 17-cell skew shape with a non-real-rooted descent polynomial, and exact tests of eight real-rootedness conjectures and questions
+
+- Version 3, published on Zenodo on 2026-12-22
+- DOI of this version: [10.5281/zenodo.25545859](https://doi.org/10.5281/zenodo.25545859)
+- DOI of all versions: [10.5281/zenodo.25422333](https://doi.org/10.5281/zenodo.25422333)
+- License: CC BY 4.0
+
+## Files
+
+| File | Bytes | SHA-256 | Same file as on Zenodo |
+|---|---:|---|---|
+| `descent_counterexample_and_tests.pdf` | 270,484 | `d59bb9f628aca3f9ee05ea72849447a2baecc150c9fbe8a75254179beda94f65` | yes |
+| `work_package_skew_descent.zip` | 7,969,477 | `be110e5fa1d974d410a6aab6ca336346590d586240fb5391dbf6ee7ce6ab04a3` | no: mentions of a time zone or a zone offset were changed to UTC in 3 of its 552 files (md5 on Zenodo: 68d4a3c221f9e1e0f898ff0151ed7edf) |
+| `work_package_skew_descent_data_1.zip` | 9,407,924 | `7ad02410c1f9687fba7c0f62d5b01bf05f40add7b41af07f51704b516934be29` | yes |
+| `work_package_skew_descent_data_2.zip` | 8,115,406 | `adead8e9962a50b83f4125e7cafefc0dd09781196d12bcb181f0604dab12d4f9` | yes |
+| `work_package_skew_descent_data_3.zip` | 2,018,315 | `ecac5458450b58df9e9885bb59cd7b1553f740c8a486ad120408e780778744a5` | yes |
+| `work_package_skew_descent_data_4.zip` | 4,147,011 | `96e6d5a603d821479b7366e0465ad23314d1b694b76d91d0fdd2c89f1afa854d` | yes |
+
+## Description, copied from the Zenodo record
+
+<p>The catalog of open real-rootedness problems kept at symmetricfunctions.com lists as open whether the descent polynomial of the standard Young tableaux of a skew shape is real-rooted, for natural and for ordinary descents. For ordinary descents the answer is no, and in substance this has been known since 2004: Brändén's labelled posets P_(m,n), whose descent polynomials have non-real zeros, have the same descent polynomial as a two-row skew shape, and the examples in Brändén's paper have 22 and 42 cells. We give a 17-cell example, the shape (15,8)/(6), whose descent polynomial 56t + 1008t^2 + 4704t^3 + 8820t^4 + 7056t^5 + 2352t^6 + 288t^7 + 9t^8 has a pair of non-real zeros, with a proof that can be checked by hand, and an exhaustive exact scan showing that 17 cells is the smallest size among connected skew shapes and that at 17 cells this shape is the only example up to rotation and transposition. The same shape is the main example of a later record of A. Lavault (21 December 2026, 10.5281/zenodo.25475139), which goes further on ordinary descents; the paper says what is in both. We then report exact tests of eight conjectures or questions of the same catalog. None is settled in general, but parts of four of them have been proved by other authors since 26 November 2026. No counterexample was found. These scans are evidence and not proofs.</p>
+<p>New in version 3. The paper names the partial proofs of E. Badalov, S. Schubr, B. Zuo and the GitHub contributor ProgramComputer on skew Schur Ehrhart polynomials, Lin-Ma Conjecture 5.1, ordered set partitions and balanced arrays, which versions 1 and 2 had missed, and says what our tests add to them. Natural descents: all 3,191,752 classes of connected skew shapes with 21 cells are real-rooted, by two programs, and the second program also confirms 19 and 20 cells. Lin-Ma Conjecture 5.1 is checked for every multiset of size 19. Ordered set partitions with big blocks: seven more single values, up to n = 4000. Balanced arrays: larger n for row sums at most 3, and a first scan for row sums at most 4. Three further entries are tested: the interlacing of the descent polynomials of permutations with long cycles, the numerators of key polynomials (34,056 cases), and the type B polynomials of Ferroni, Pagaria and Vecchi (n up to 340). Thawinrak's conjecture on integral polymatroids is false, by S. Schubr (10 December 2026) and Y.-J. Lee (14 December 2026). No theorem of the earlier versions is changed. A supplement with the proofs behind the new programs is in the archive.</p>
+<p>The proofs and programs were produced with AI models of Anthropic in sessions directed by the author: Claude Opus 5.5 wrote the proofs and programs of all three versions with few exceptions, Claude Fable 5.2 pinned statements, wrote one short argument and read version 1, Claude Sonnet 5.5 refereed with programs of its own, and Claude Opus 5.6 ran the long computations of version 3 and wrote its text. A fresh session of Claude Opus 5.6, the same model as the writer, checked version 3 with programs of its own and found no wrong theorem or proof; its 21 corrections of the text are entered. The archive also holds a Lean 4 proof, checked by the Lean kernel, that the polynomial above is not real-rooted. No specialist has read the paper yet.</p>
