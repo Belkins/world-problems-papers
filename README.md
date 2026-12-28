@@ -1,6 +1,6 @@
 # World-Problems: papers, programs and data
 
-This repository is a second copy of 17 research uploads that are public on Zenodo under the name Vlad Podoliako. For each upload it holds the newest version of the paper (PDF) and its work package (programs, data and logs), as read from Zenodo on 28 December 2026. It also holds 10 papers dated 26 December 2026 and 27 December 2026 that are published here first and are not on Zenodo.
+This repository is a second copy of 17 research uploads that are public on Zenodo under the name Vlad Podoliako. For each upload it holds the newest version of the paper (PDF) and its work package (programs, data and logs), as read from Zenodo on 28 December 2026. It also holds 10 papers dated 26 December 2026 and 27 December 2026 that are published here first and are not on Zenodo. In addition it holds 3 machine-checked proofs in Lean 4, for papers 6, 7 and 14 of the 17 uploads, dated 28 December 2026 and published here first.
 
 ## AI did the work
 
@@ -12,9 +12,11 @@ The descriptions of these 17 uploads say that, as far as the author knows, no sp
 
 Each of the 10 papers published here first has a statement on the use of AI, in the paper and in its description, that names the Claude models involved, and says that no specialist has read the proofs. Each also says that the author asked for the search that led to it, decided what is published and takes responsibility for the content. The exact account is that statement; the description is in the README of the paper's folder.
 
+Each of the 3 Lean proofs published here first has a statement, in the README.txt of its archive and in its description, that names the Claude models involved and says that no specialist has read it. Lean checks the proof of a formal statement; whether that statement says what the paper says is for a reader to judge.
+
 Read every claim here as a claim to check.
 
-The work packages hold the programs and data behind the results, so that results can be recomputed. Not everything can be rerun from an archive alone. Among the 17 uploads, the descriptions of papers 3, 6 and 13 name data or programs that are not in their archives, and the description of paper 4 points to the README in its archive for what cannot be rerun. For the 10 papers published here first, the README.txt at the top of each work package has a part named REQUIREMENTS on what its programs need.
+The work packages hold the programs and data behind the results, so that results can be recomputed. Not everything can be rerun from an archive alone. Among the 17 uploads, the descriptions of papers 3, 6 and 13 name data or programs that are not in their archives, and the description of paper 4 points to the README in its archive for what cannot be rerun. For the 10 papers published here first, the README.txt at the top of each work package has a part named REQUIREMENTS on what its programs need. The README.txt in the archive of each Lean proof has a part named REQUIREMENTS that names the version of Lean that checked it.
 
 ## The uploads
 
@@ -53,12 +55,21 @@ The work packages hold the programs and data behind the results, so that results
 | 23 | [Largest compatible sets of Golay spreading sequences: the exact value for n = 8 and bounds for n = 7](23-golay-spreading-sets/) | 1 | 2026-12-26 |
 | reading | [An outside reading of OpenAI's Riemann Hypothesis and Birch and Swinnerton-Dyer families](reading-openai-rh-and-bsd/) | 1 | 2026-12-26 |
 
+## Machine-checked proofs published here first
+
+| Paper | What is proved | Dated |
+|---|---|---|
+| [`06-polyphase-barker`](06-polyphase-barker/) | [Lean proof: generalized Barker sequences exist at the lengths 71, 73, 74, 75, 78, 79 and 80](lean-06-polyphase-barker/) | 2026-12-28 |
+| [`07-skew-descent`](07-skew-descent/) | [Lean proof: the descent polynomial of the skew shape (15,8)/(6), from the tableaux to a non-real zero](lean-07-skew-descent/) | 2026-12-28 |
+| [`14-blake-typed-sequences`](14-blake-typed-sequences/) | [Lean proof of Blake's conjecture on typed sequences over the quaternion group](lean-14-blake-typed-sequences/) | 2026-12-28 |
+
 ## How these files relate to Zenodo
 
 - Each PDF of the 17 uploads is the same file as on Zenodo.
 - Each archive of the 17 uploads is the archive from Zenodo, and 14 of the 23 are the same files. In the other 9, each mention of a local time zone was changed to UTC, in 72 files in all: in log lines, comments and program text, and in the date field of 6 figure files, where the zone offset was set to zero. A few such mentions were removed instead. The clock digits were not changed and nothing else in the files differs; a changed file is stored in its archive without compression. The checksums of these 9 archives therefore differ from Zenodo's.
 - The 10 papers published here first are not on Zenodo. Each of their archives was built from the package folder of the paper.
 - The archives of `16-circulant-frames` and `reading-openai-rh-and-bsd` were changed on 28 December 2026, after they were first public here. The README of each of these folders says what changed; the papers are unchanged.
+- The 3 Lean proofs published here first are not on Zenodo. Each of their archives was built from the folder of the proof.
 - `CHECKSUMS.txt` lists every PDF and every archive with its SHA-256, its MD5 and its size, and says whether it is the same file as on Zenodo.
 
 ## License
@@ -66,5 +77,7 @@ The work packages hold the programs and data behind the results, so that results
 Creative Commons Attribution 4.0 International (CC BY 4.0), as on the Zenodo records: https://creativecommons.org/licenses/by/4.0/
 
 The papers published here first are under the same license. Files of other authors inside their archives keep their own terms: the README.txt at the top of the archive names them, and the README of the paper's folder says which they are. This concerns 16-circulant-frames, 22-yang-mills-specification, reading-openai-rh-and-bsd. The files written for the archive of 22-yang-mills-specification are under other terms than the paper: the README.txt of the archive states them, and the README of the folder repeats them.
+
+The files in the archives of lean-06-polyphase-barker, lean-07-skew-descent, lean-14-blake-typed-sequences are under other terms than the papers: the README.txt of the archive states them, and the README of the folder repeats them.
 
 Some files inside the archives come under other terms, stated beside them. The Lean folders in the archives of papers 7 and 12 are released under the Apache License 2.0. The archives of two reading reports (ultraflat Littlewood, and Birch and Swinnerton-Dyer) contain Lean files that reproduce lines from OpenAI's repository openai/math, which is published under the Apache License 2.0. Several archives also hold saved search results from arXiv, Crossref and OpenAlex, which contain titles and abstracts by other authors.

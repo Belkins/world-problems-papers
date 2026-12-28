@@ -66,3 +66,6 @@ a4953ae1cf6d4f1694a5018d7f190980d4ea1b9489cde9b7ea0e9d129ab29ac7  c8c23917235d7e
 2749937e6b269434732519e605222a74955408fb09e689efd8938e1ba1540705  70ee2e0d89c8669255280c502f76c7b3      302182  23-golay-spreading-sets/work_package_golay_spreading_sets.zip  not on Zenodo: published here first
 83e360a08c06e842d5e0a1ebf7b108b48a65b188abaea8afaa2d9bc13d4763c6  fa9ab7464ef5128c3cc5a9240345e892      156522  reading-openai-rh-and-bsd/outside_reading_openai_rh_bsd.pdf  not on Zenodo: published here first
 5ce1ee9aa956a440b39ee991f4b3f9463dad712932dc95e2de83d2bb1b8da423  1ac91f9a2bf4de97549a483ed8ac845c     1828463  reading-openai-rh-and-bsd/work_package_reading_openai_rh_and_bsd.zip  not on Zenodo: published here first
+f55a212d69c61ce8f04b33a7e394cfd0dd47e2d28748941f6bab40bccd120584  1e54d9f364d79c1623441c68b5bb25a3       91298  lean-06-polyphase-barker/lean_proof_polyphase_barker.zip  not on Zenodo: published here first
+d7b43f9080dce7c5cda13e6dda795448c95c34cce9a9363d0fcf07bfdceeb5c9  fd444cbb691cf7dc5b4e2a0f16c423eb      131006  lean-07-skew-descent/lean_proof_skew_descent.zip  not on Zenodo: published here first
+8c73ef4da652c10884e5e077a91350ca51d0218cd75c47bc0f1c81e37059d0b0  5b7ace26c27c983244d6e8e27eea111a      105458  lean-14-blake-typed-sequences/lean_proof_blake_typed_sequences.zip  not on Zenodo: published here first
