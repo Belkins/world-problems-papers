@@ -2,6 +2,7 @@
 
 - Version 1, dated 26 December 2026, revised 27 December 2026
 - Published here first. It is not on Zenodo.
+- The archive was changed on 28 December 2026: a note at the head of the program code/novelty_table_v2.py now names the source and the licence of a list of 41 numbers in it, which is copied from SageMath; nothing else in the archive changed. The paper is unchanged.
 - License: CC BY 4.0
 - In the archive, from other authors and under their own terms: the 237 pairs of Table 5 of Cati and Pasechnik, arXiv:2411.18897, in data/skew_exponents_table5.txt; that paper is published under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), and the file keeps those terms; two things from SageMath, which is under the GNU General Public License, version 2 or any later version: the function graph() of the program code/mathon_conference.py, adapted from the function MathonPseudocyclicStronglyRegularGraph of the file src/sage/graphs/generators/families.py, and a list of 41 numbers in code/novelty_table_v2.py, copied from the file src/sage/combinat/matrices/hadamard_matrix.py; the program and the list keep those terms, and the text of version 2 of that licence is LICENSE-GPL-2.0.txt in the archive
 
@@ -10,7 +11,7 @@
 | File | Bytes | SHA-256 |
 |---|---:|---|
 | `two_circulant_equiangular_tight_frames.pdf` | 140,520 | `0349e38abbef9004430740671d9fd6026da8f0b044084e27e7100ad2d09cff34` |
-| `work_package_circulant_frames.zip` | 11,226,980 | `7df9ca7dfeb5c3dbf59a9af200caf56912c6e4ae5fa9217f1b32b3fc0571cab5` |
+| `work_package_circulant_frames.zip` | 11,227,423 | `1fcf39cc3f212092afebf01aea8d268ae52ea19706212ad8d2e7137864d66d0f` |
 
 The archive holds the 125 files of the paper's package.
 

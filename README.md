@@ -1,6 +1,6 @@
 # World-Problems: papers, programs and data
 
-This repository is a second copy of 17 research uploads that are public on Zenodo under the name Vlad Podoliako. For each upload it holds the newest version of the paper (PDF) and its work package (programs, data and logs), as read from Zenodo on 27 December 2026. It also holds 10 papers dated 26 December 2026 and 27 December 2026 that are published here first and are not on Zenodo.
+This repository is a second copy of 17 research uploads that are public on Zenodo under the name Vlad Podoliako. For each upload it holds the newest version of the paper (PDF) and its work package (programs, data and logs), as read from Zenodo on 28 December 2026. It also holds 10 papers dated 26 December 2026 and 27 December 2026 that are published here first and are not on Zenodo.
 
 ## AI did the work
 
@@ -58,6 +58,7 @@ The work packages hold the programs and data behind the results, so that results
 - Each PDF of the 17 uploads is the same file as on Zenodo.
 - Each archive of the 17 uploads is the archive from Zenodo, and 14 of the 23 are the same files. In the other 9, each mention of a local time zone was changed to UTC, in 72 files in all: in log lines, comments and program text, and in the date field of 6 figure files, where the zone offset was set to zero. A few such mentions were removed instead. The clock digits were not changed and nothing else in the files differs; a changed file is stored in its archive without compression. The checksums of these 9 archives therefore differ from Zenodo's.
 - The 10 papers published here first are not on Zenodo. Each of their archives was built from the package folder of the paper.
+- The archives of `16-circulant-frames` and `reading-openai-rh-and-bsd` were changed on 28 December 2026, after they were first public here. The README of each of these folders says what changed; the papers are unchanged.
 - `CHECKSUMS.txt` lists every PDF and every archive with its SHA-256, its MD5 and its size, and says whether it is the same file as on Zenodo.
 
 ## License

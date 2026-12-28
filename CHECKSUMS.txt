@@ -42,7 +42,7 @@ c14b35ab271ea98df1e9a0dc03c6e160e3e05aafa58408d1db7dae0ab2ead0b3  30d8e789d020ad
 c9d29e0429b521b6d9abf66a96cd8dd74079e94bc1077d581dc4a1e2eb58177c  3e0db5a2d98e25d43b8192e95773cd53      134188  15-channel-capacity-intervals/trapdoor_ising_capacity_intervals.pdf  not on Zenodo: published here first
 e5de7f3fe1590b1d201de4cdafc703ba34394d3b449896b5047cfc4a84fa2e2a  ae394b33b00961091c3e39ce239e39a0    23829211  15-channel-capacity-intervals/work_package_channel_capacity_intervals.zip  not on Zenodo: published here first
 0349e38abbef9004430740671d9fd6026da8f0b044084e27e7100ad2d09cff34  7233eb2064a6982c6c2ee9282500aaf4      140520  16-circulant-frames/two_circulant_equiangular_tight_frames.pdf  not on Zenodo: published here first
-7df9ca7dfeb5c3dbf59a9af200caf56912c6e4ae5fa9217f1b32b3fc0571cab5  039536b713b119a51b363631213e5463    11226980  16-circulant-frames/work_package_circulant_frames.zip  not on Zenodo: published here first
+1fcf39cc3f212092afebf01aea8d268ae52ea19706212ad8d2e7137864d66d0f  da72d933b5b40a2e38af152726565693    11227423  16-circulant-frames/work_package_circulant_frames.zip  not on Zenodo: published here first
 9c91bcacf3ae597d8027ece2ed1d7374b05b7c32bdd6ebf43512d588fbb09b03  83c885d581ff07606da5535d6231da8c      131882  17-nsm-filters/nsm_filters_all_packet_lengths.pdf  not on Zenodo: published here first
 f4e946fc0cca86f7a12874924e87be697cb258d0f442b79afb483ddff23e0b11  1d3fd6fe5bae6e45fe4cc47d6591c650     3844507  17-nsm-filters/work_package_nsm_filters.zip  not on Zenodo: published here first
 49e7f9bf3afdf1b065fa2bc4c5113b9b4d98c08ba941c064ccd58d1d1c2c8fc0  bf5f97e272a6693f7429f43a618f1b91      121585  18-planar-constellations/minimum_energy_planar_constellations.pdf  not on Zenodo: published here first
@@ -65,4 +65,4 @@ a4953ae1cf6d4f1694a5018d7f190980d4ea1b9489cde9b7ea0e9d129ab29ac7  c8c23917235d7e
 1312c7e0e72877c9e22b1defcaac654a628fa65d807cef7efe392ec1899fdd73  495f4e08db5b5d5cc1cc41f342bcc161      114895  23-golay-spreading-sets/compatible_golay_spreading_sets.pdf  not on Zenodo: published here first
 2749937e6b269434732519e605222a74955408fb09e689efd8938e1ba1540705  70ee2e0d89c8669255280c502f76c7b3      302182  23-golay-spreading-sets/work_package_golay_spreading_sets.zip  not on Zenodo: published here first
 83e360a08c06e842d5e0a1ebf7b108b48a65b188abaea8afaa2d9bc13d4763c6  fa9ab7464ef5128c3cc5a9240345e892      156522  reading-openai-rh-and-bsd/outside_reading_openai_rh_bsd.pdf  not on Zenodo: published here first
-a80eff10f0b6656749cac785a5f90ce99d3deb72e7b99572a56d46c492b90970  855c2578a49ca4e202d85dd97a5805b5     1828200  reading-openai-rh-and-bsd/work_package_reading_openai_rh_and_bsd.zip  not on Zenodo: published here first
+5ce1ee9aa956a440b39ee991f4b3f9463dad712932dc95e2de83d2bb1b8da423  1ac91f9a2bf4de97549a483ed8ac845c     1828463  reading-openai-rh-and-bsd/work_package_reading_openai_rh_and_bsd.zip  not on Zenodo: published here first

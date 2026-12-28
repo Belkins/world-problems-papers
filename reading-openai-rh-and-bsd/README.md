@@ -2,15 +2,16 @@
 
 - Version 1, dated 26 December 2026
 - Published here first. It is not on Zenodo.
+- The archive was changed on 28 December 2026: NOTICE.txt has a new part on short quotations of OpenAI's Lean files in notes, referee reports and two saved outputs, and now says that one listing holds names only; MANIFEST.txt has the new entry for NOTICE.txt and the new total of bytes; nothing else in the archive changed. The paper is unchanged.
 - License: CC BY 4.0
-- In the archive, from other authors and under their own terms: copies of files of OpenAI's repository openai/math, files that contain text of its Lean files, and listings of the files of that repository (Apache License 2.0; the copy of the licence is LICENSE-openai-math-Apache-2.0.txt, and NOTICE.txt lists the files)
+- In the archive, from other authors and under their own terms: copies of files of OpenAI's repository openai/math, files that contain text of its Lean files, and listings of the files of that repository (Apache License 2.0; the copy of the licence is LICENSE-openai-math-Apache-2.0.txt, and NOTICE.txt lists the files and says that notes, referee reports and two saved outputs quote short passages of the Lean files)
 
 ## Files
 
 | File | Bytes | SHA-256 |
 |---|---:|---|
 | `outside_reading_openai_rh_bsd.pdf` | 156,522 | `83e360a08c06e842d5e0a1ebf7b108b48a65b188abaea8afaa2d9bc13d4763c6` |
-| `work_package_reading_openai_rh_and_bsd.zip` | 1,828,200 | `a80eff10f0b6656749cac785a5f90ce99d3deb72e7b99572a56d46c492b90970` |
+| `work_package_reading_openai_rh_and_bsd.zip` | 1,828,463 | `5ce1ee9aa956a440b39ee991f4b3f9463dad712932dc95e2de83d2bb1b8da423` |
 
 The archive holds the 677 files of the paper's package.
 
