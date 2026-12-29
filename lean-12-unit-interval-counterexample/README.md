@@ -3,13 +3,14 @@
 - A machine-checked proof in Lean 4 for the paper in [`12-unit-interval-counterexample`](../12-unit-interval-counterexample/)
 - Dated 28 December 2026, checked with Lean 4.36.0
 - Published here first. It is not on Zenodo.
+- The archive was changed on 29 December 2026: README.txt has a new note, NAMES OF OTHER FOLDERS IN THE FILES, which says where the two folders that comments of the Lean files name are found in this repository, and a line under its heading that names the day; nothing else in the archive changed. No Lean file changed.
 - License of this page: CC BY 4.0. The files in the archive are under other terms, as its README.txt says: all files of the archive, under the Apache License 2.0, whose text is in the file LICENSE
 
 ## Files
 
 | File | Bytes | SHA-256 |
 |---|---:|---|
-| `lean_proof_unit_interval_counterexample.zip` | 245,441 | `ec7026aed47c0a94785a766bab9a27b6b9a03bdbbd2b522b397372ff5269d648` |
+| `lean_proof_unit_interval_counterexample.zip` | 245,729 | `cc667a99de54a1d67f6a0a85b161dc94fa4efe06fefb6b3704d56fb7e491d7d4` |
 
 The archive holds the 25 files of the proof's folder.
 

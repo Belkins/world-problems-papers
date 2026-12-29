@@ -1,6 +1,6 @@
 # World-Problems: papers, programs and data
 
-This repository is a second copy of 17 research uploads that are public on Zenodo under the name Vlad Podoliako. For each upload it holds the newest version of the paper (PDF) and its work package (programs, data and logs), as read from Zenodo on 28 December 2026. It also holds 10 papers dated 26 December 2026 and 27 December 2026 that are published here first and are not on Zenodo. In addition it holds 6 machine-checked proofs in Lean 4, for papers 1, 5, 6, 7, 12 and 14 of the 17 uploads, dated 28 December 2026 and published here first.
+This repository is a second copy of 17 research uploads that are public on Zenodo under the name Vlad Podoliako. For each upload it holds the newest version of the paper (PDF) and its work package (programs, data and logs), as read from Zenodo on 29 December 2026. It also holds 10 papers dated 26 December 2026 and 27 December 2026 that are published here first and are not on Zenodo. In addition it holds 6 machine-checked proofs in Lean 4, for papers 1, 5, 6, 7, 12 and 14 of the 17 uploads, dated 28 December 2026 and published here first.
 
 ## AI did the work
 
@@ -73,6 +73,7 @@ The work packages hold the programs and data behind the results, so that results
 - The 10 papers published here first are not on Zenodo. Each of their archives was built from the package folder of the paper.
 - The archives of `16-circulant-frames` and `reading-openai-rh-and-bsd` were changed on 28 December 2026, after they were first public here. The README of each of these folders says what changed; the papers are unchanged.
 - The 6 Lean proofs published here first are not on Zenodo. Each of their archives was built from the folder of the proof.
+- The archives of `lean-01-newman-phase-conjecture` and `lean-12-unit-interval-counterexample` were changed on 29 December 2026, after they were first public here. The README of each of these folders says what changed; no Lean file changed.
 - `CHECKSUMS.txt` lists every PDF and every archive with its SHA-256, its MD5 and its size, and says whether it is the same file as on Zenodo.
 
 ## License
