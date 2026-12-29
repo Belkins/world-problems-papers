@@ -48,7 +48,7 @@ The work packages hold the programs and data behind the results, so that results
 | 16 | [Two-circulant equiangular tight frames of d × 2d exist for every d from 166 to 1887](16-circulant-frames/) | 1 | 2026-12-26, revised 2026-12-27 |
 | 17 | [The best rate-2 NSM filters with taps (3,3,3,2,2,1) keep the 2-ASK minimum distance at every packet length](17-nsm-filters/) | 1 | 2026-12-26, revised 2026-12-27 |
 | 18 | [The minimum-energy planar signal constellations with 7 to 12 points: cases of a conjecture of Graham and Sloane](18-planar-constellations/) | 1 | 2026-12-26 |
-| 19 | [An explicit constant in the enstrophy growth bound for the Navier-Stokes equations](19-enstrophy-constant/) | 1 | 2026-12-27 |
+| 19 | [An explicit constant in the enstrophy growth bound for the Navier-Stokes equations](19-enstrophy-constant/) | 1 | 2026-12-27, corrected 2026-12-29 |
 | 20 | [An explicit coupling range in the mass gap theorem for anisotropic lattice Yang-Mills theory in three dimensions](20-anisotropic-lattice-gap/) | 1 | 2026-12-27 |
 | 21 | [The exceptional characters of Klein hypersurfaces in dimensions 4 and 6: a conjecture of Pastrana and Villaflor](21-klein-exceptional-characters/) | 1 | 2026-12-26, corrected 2026-12-27 |
 | 22 | [Two questions on the public formal statement of four-dimensional Yang-Mills existence: the boundary clause and the zero slots](22-yang-mills-specification/) | 1 | 2026-12-26, corrected 2026-12-27 |
@@ -72,6 +72,7 @@ The work packages hold the programs and data behind the results, so that results
 - Each archive of the 17 uploads is the archive from Zenodo, and 14 of the 23 are the same files. In the other 9, each mention of a local time zone was changed to UTC, in 72 files in all: in log lines, comments and program text, and in the date field of 6 figure files, where the zone offset was set to zero. A few such mentions were removed instead. The clock digits were not changed and nothing else in the files differs; a changed file is stored in its archive without compression. The checksums of these 9 archives therefore differ from Zenodo's.
 - The 10 papers published here first are not on Zenodo. Each of their archives was built from the package folder of the paper.
 - The archives of `16-circulant-frames` and `reading-openai-rh-and-bsd` were changed on 28 December 2026, after they were first public here. The README of each of these folders says what changed; the papers are unchanged.
+- The paper of `19-enstrophy-constant` was changed on 29 December 2026, after it was first public here. The README of its folder says what changed and names the commit that holds the version before.
 - The 6 Lean proofs published here first are not on Zenodo. Each of their archives was built from the folder of the proof.
 - The archives of `lean-01-newman-phase-conjecture` and `lean-12-unit-interval-counterexample` were changed on 29 December 2026, after they were first public here. The README of each of these folders says what changed; no Lean file changed.
 - `CHECKSUMS.txt` lists every PDF and every archive with its SHA-256, its MD5 and its size, and says whether it is the same file as on Zenodo.
