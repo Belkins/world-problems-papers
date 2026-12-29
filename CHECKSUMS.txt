@@ -71,3 +71,4 @@ d7b43f9080dce7c5cda13e6dda795448c95c34cce9a9363d0fcf07bfdceeb5c9  fd444cbb691cf7
 8c73ef4da652c10884e5e077a91350ca51d0218cd75c47bc0f1c81e37059d0b0  5b7ace26c27c983244d6e8e27eea111a      105458  lean-14-blake-typed-sequences/lean_proof_blake_typed_sequences.zip  not on Zenodo: published here first
 3c1ebd6eb39ddea38b67549a9ef7718ded059da560e7b1ec3e09cb7bd5d1f4bc  092c0f76f7061b0a2e300a0ec6dc98c1      124328  lean-05-hrt-dependent-shifts/lean_proof_hrt_dependent_shifts.zip  not on Zenodo: published here first
 ec7026aed47c0a94785a766bab9a27b6b9a03bdbbd2b522b397372ff5269d648  a87eeb637361a690b94bd5e7bbf73a03      245441  lean-12-unit-interval-counterexample/lean_proof_unit_interval_counterexample.zip  not on Zenodo: published here first
+6ce96000ff0a3ee54ed661286b60919f9f65fd867dd91e85f7e239de2904804f  eadb69a7ad6a105b9c8768c0c7d127e7       27596  lean-01-newman-phase-conjecture/lean_proof_newman_phase_conjecture.zip  not on Zenodo: published here first
