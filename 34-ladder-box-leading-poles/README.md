@@ -1,0 +1,22 @@
+# The leading poles of the massless planar ladder box at every loop order: proof of a conjecture of Cesinger, Kardos, Klann, Moch and Schnetz
+
+- Version 1, dated 30 December 2026
+- Published here first. It is not on Zenodo.
+- License: CC BY 4.0
+
+## Files
+
+| File | Bytes | SHA-256 |
+|---|---:|---|
+| `ladder_box_leading_poles.pdf` | 238,484 | `dfae8868973c826a7de9fa4d2ae7a9d171c440c443f34a16fd6ebbe7615229b0` |
+| `work_package_ladder_box_leading_poles.zip` | 245,915 | `9bbd7bec31e39d7813229261c78cbb7ffb6e8a9e0be33bcffe4c744d095c9f28` |
+
+The archive holds the 83 files of the paper's package.
+
+## Description
+
+<p>This paper proves closed formulas for the four leading Laurent coefficients of the massless on-shell planar ladder box in 4 - 2 eps dimensions, for every loop order and every x = t/s &gt; 0. The first of them is 4^l/(l!)^2 at l loops. A generating function in terms of Bessel functions follows through the same four orders. The formulas and the generating function are not new: Cesinger, Kardos, Klann, Moch and Schnetz (arXiv:2611.39615v1, 29 November 2026) found them from data up to eight loops and conjectured that they hold at all loop orders. What is new, as far as we found, is the proof. It assumes the usual definition of the integral by Schwinger parameters for small eps &lt; 0 and the existence of its Laurent expansion at eps = 0, which is taken from the literature. Schnetz (arXiv:2612.37029v1, 22 December 2026) conjectures the first two coefficients for all loop orders as well and says that a proof is possible, without giving one. For two loops Bargiela (arXiv:2612.37797v1, 22 December 2026) gives the whole integral in closed form. We found no earlier proof for all loop orders in searches of arXiv, Zenodo, GitHub and worldresearchstate.com on 30 December 2026, and none when the searches were repeated before publication, with OpenAlex, Crossref, INSPIRE, the names of the folders of ten GitHub repositories that hold many problems, and the site lefttosolve.com added; such searches can miss things. The conjecture of the same authors for the non-planar box and the fifth and later coefficients are not treated.</p>
+
+<p>The archive holds the paper, the program that checks the certificates of the last step in exact arithmetic, further exact checks, the numerical tests with their stored outputs, the separate programs of a checking session, of the session that audited the paper and of the directing session, and a README with the commands and measured run times. The numerical tests are not part of the proof. The formulas were known before the proof was made, so their agreement with it is not a blind test.</p>
+
+<p>Use of AI: the proof, the programs and the text were made by Claude Opus 5.6, an AI model of Anthropic, in work directed by Claude Fable 5.2. A fresh session of Claude Opus 5.6, the same model, read the proof cold and found no error in the statement; its six minor repairs were made afterwards. Another fresh session of Claude Opus 5.6 then audited the finished paper claim by claim, derived every step again and found no error in the theorem or the proof. It asked for seven corrections; they were made afterwards. A last fresh session of the same model checked the two corrections on earlier work and found that they hold; at that point nobody but the session that made them had read the others. Later the directing session, Claude Fable 5.2 and so another AI model, read the finished paper, rederived the proof step by step and checked the last step with a program of its own, which is in the archive; it found no error. It read the estimates for the interchanges of integrals and for the remainder without working through them in detail. Before publication a further session of Claude Opus 5.6 repeated the searches for earlier work, and the directing session ran its own search programs and wrote the item on that into the paper. Before this paper becomes public, a fresh session of Claude Opus 5.6 goes through all files of the release that contains it with programs, reads the texts that describe them, and compares the paper with its archive and its description; that is not a check of the mathematics, and it is not counted where this text or the paper says that nobody has read a late change. No specialist has read the proof. The author, Vlad Podoliako, is not a specialist in this field and takes responsibility for the content.</p>
