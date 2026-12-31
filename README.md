@@ -1,6 +1,6 @@
 # World-Problems: papers, programs and data
 
-This repository is a second copy of 17 research uploads that are public on Zenodo under the name Vlad Podoliako. For each upload it holds the newest version of the paper (PDF) and its work package (programs, data and logs), as read from Zenodo on 30 December 2026. It also holds 22 papers dated 26 December 2026, 27 December 2026 and 30 December 2026 that are published here first and are not on Zenodo. In addition it holds 6 machine-checked proofs in Lean 4, for papers 1, 5, 6, 7, 12 and 14 of the 17 uploads, dated 28 December 2026 and published here first.
+This repository is a second copy of 17 research uploads that are public on Zenodo under the name Vlad Podoliako. For each upload it holds the newest version of the paper (PDF) and its work package (programs, data and logs), as read from Zenodo on 31 December 2026. It also holds 22 papers dated 26 December 2026, 27 December 2026 and 30 December 2026 that are published here first and are not on Zenodo. It further holds corrected versions of papers 1, 7, 10, 13 and 14 of the uploads, dated 30 December 2026, which are published here first and are not on Zenodo; the uploads themselves are unchanged. In addition it holds 6 machine-checked proofs in Lean 4, for papers 1, 5, 6, 7, 12 and 14 of the 17 uploads, dated 28 December 2026 and published here first.
 
 ## AI did the work
 
@@ -11,6 +11,8 @@ What the papers say about who directed the work: 13 of the 17 say that it was do
 The descriptions of these 17 uploads say that, as far as the author knows, no specialist had read or checked the work when it was published, and those of the three reading reports add that the author is not a specialist.
 
 Each of the 22 papers published here first has a statement on the use of AI, in the paper and in its description, that names the Claude models involved, and says that no specialist has read it. Each also says that the author takes responsibility for the content. The exact account is that statement; the description is in the README of the paper's folder.
+
+Each of the 5 corrected versions has a statement on the use of AI, in the paper and in its description, that names the Claude models involved, and says that no specialist has read it. The README of its folder says what was corrected.
 
 Each of the 6 Lean proofs published here first has a statement, in the README.txt of its archive and in its description, that names the Claude models involved and says that no specialist has read it. Lean checks the proof of a formal statement; whether that statement says what the paper says is for a reader to judge.
 
@@ -45,13 +47,13 @@ The work packages hold the programs and data behind the results, so that results
 | | Title | Version | Dated |
 |---|---|---|---|
 | 15 | [Certified capacity intervals for the trapdoor channel and the Ising channel without feedback](15-channel-capacity-intervals/) | 1 | 2026-12-26, revised 2026-12-27 |
-| 16 | [Two-circulant equiangular tight frames of d × 2d exist for every d from 166 to 1887](16-circulant-frames/) | 1 | 2026-12-26, revised 2026-12-27 |
+| 16 | [Two-circulant equiangular tight frames of d × 2d exist for every d from 166 to 1887](16-circulant-frames/) | 1 | 2026-12-26, revised 2026-12-27, corrected 2026-12-30 |
 | 17 | [The best rate-2 NSM filters with taps (3,3,3,2,2,1) keep the 2-ASK minimum distance at every packet length](17-nsm-filters/) | 1 | 2026-12-26, revised 2026-12-27 |
 | 18 | [The minimum-energy planar signal constellations with 7 to 12 points: cases of a conjecture of Graham and Sloane](18-planar-constellations/) | 1 | 2026-12-26 |
-| 19 | [An explicit constant in the enstrophy growth bound for the Navier-Stokes equations](19-enstrophy-constant/) | 1 | 2026-12-27, corrected 2026-12-29 |
-| 20 | [An explicit coupling range in the mass gap theorem for anisotropic lattice Yang-Mills theory in three dimensions](20-anisotropic-lattice-gap/) | 1 | 2026-12-27 |
+| 19 | [An explicit constant in the enstrophy growth bound for the Navier-Stokes equations](19-enstrophy-constant/) | 1 | 2026-12-27, corrected 2026-12-30 |
+| 20 | [An explicit coupling range in the mass gap theorem for anisotropic lattice Yang-Mills theory in three dimensions](20-anisotropic-lattice-gap/) | 1 | 2026-12-27, corrected 2026-12-30 |
 | 21 | [The exceptional characters of Klein hypersurfaces in dimensions 4 and 6: a conjecture of Pastrana and Villaflor](21-klein-exceptional-characters/) | 1 | 2026-12-26, corrected 2026-12-27 |
-| 22 | [Two questions on the public formal statement of four-dimensional Yang-Mills existence: the boundary clause and the zero slots](22-yang-mills-specification/) | 1 | 2026-12-26, corrected 2026-12-27 |
+| 22 | [Two questions on the public formal statement of four-dimensional Yang-Mills existence: the boundary clause and the zero slots](22-yang-mills-specification/) | 1 | 2026-12-26, corrected 2026-12-27, corrected 2026-12-30 |
 | 23 | [Largest compatible sets of Golay spreading sequences: the exact value for n = 8 and bounds for n = 7](23-golay-spreading-sets/) | 1 | 2026-12-26 |
 | 24 | [The h\*-polynomials of parking function polytopes have only real zeros in every dimension](24-parking-real-zeros/) | 2 | 2026-12-30 |
 | 25 | [Metrics with a double eigenvalue and a monotone L^4 norm: the existence question for reconnected Allen-Cahn branches](25-reconnection-metrics/) | 1 | 2026-12-30 |
@@ -67,13 +69,23 @@ The work packages hold the programs and data behind the results, so that results
 | 35 | [Unit interval orders of width at most four have real-rooted P-Eulerian polynomials: a computer-assisted proof](35-unit-interval-width-four/) | 1 | 2026-12-30 |
 | reading | [An outside reading of OpenAI's Riemann Hypothesis and Birch and Swinnerton-Dyer families](reading-openai-rh-and-bsd/) | 1 | 2026-12-26 |
 
+## Corrected versions of papers of the uploads, published here first
+
+| Paper | Title | Version | Dated |
+|---|---|---|---|
+| 1 | [The Newman phase conjecture: what is true, how fast, and where it fails](01-newman-phase-conjecture-corrected/) | 4 | 2026-12-30 |
+| 7 | [A 17-cell skew shape with a non-real-rooted descent polynomial, and exact tests of eight real-rootedness conjectures and questions](07-skew-descent-corrected/) | 4 | 2026-12-30 |
+| 10 | [Two facts about the b-dependence of bt-monotone Hurwitz numbers, and exact tests of two conjectures of Coulter and Do](10-bt-monotone-hurwitz-corrected/) | 4 | 2026-12-30 |
+| 13 | [The product-sum inequality for Fano polytopes, and the least variance of a reflexive polytope](13-product-sum-fano-corrected/) | 2 | 2026-12-30 |
+| 14 | [Typed sequences over roots of unity, and a later proof of Blake's conjecture over the quaternion group](14-blake-typed-sequences-corrected/) | 2 | 2026-12-30 |
+
 ## Machine-checked proofs published here first
 
 | Paper | What is proved | Dated |
 |---|---|---|
 | [`06-polyphase-barker`](06-polyphase-barker/) | [Lean proof: generalized Barker sequences exist at the lengths 71, 73, 74, 75, 78, 79 and 80](lean-06-polyphase-barker/) | 2026-12-28 |
 | [`07-skew-descent`](07-skew-descent/) | [Lean proof: the descent polynomial of the skew shape (15,8)/(6), from the tableaux to a non-real zero](lean-07-skew-descent/) | 2026-12-28 |
-| [`14-blake-typed-sequences`](14-blake-typed-sequences/) | [Lean proof of Blake's conjecture on typed sequences over the quaternion group](lean-14-blake-typed-sequences/) | 2026-12-28 |
+| [`14-blake-typed-sequences`](14-blake-typed-sequences/) | [A later Lean proof of Blake's conjecture on typed sequences over the quaternion group, and a theorem on roots of unity](lean-14-blake-typed-sequences/) | 2026-12-28 |
 | [`05-hrt-dependent-shifts`](05-hrt-dependent-shifts/) | [Lean proof: the functions with linearly dependent time-frequency shifts form a subspace closed under conjugation](lean-05-hrt-dependent-shifts/) | 2026-12-28 |
 | [`12-unit-interval-counterexample`](12-unit-interval-counterexample/) | [Lean proof: a unit interval order on 33 elements whose P-Eulerian polynomial has a non-real zero](lean-12-unit-interval-counterexample/) | 2026-12-28 |
 | [`01-newman-phase-conjecture`](01-newman-phase-conjecture/) | [Lean proof for the Newman phase conjecture: the limit holds exactly when the end values agree, and the printed form fails](lean-01-newman-phase-conjecture/) | 2026-12-28 |
@@ -83,10 +95,12 @@ The work packages hold the programs and data behind the results, so that results
 - Each PDF of the 17 uploads is the same file as on Zenodo.
 - Each archive of the 17 uploads is the archive from Zenodo, and 14 of the 23 are the same files. In the other 9, each mention of a local time zone was changed to UTC, in 72 files in all: in log lines, comments and program text, and in the date field of 6 figure files, where the zone offset was set to zero. A few such mentions were removed instead. The clock digits were not changed and nothing else in the files differs; a changed file is stored in its archive without compression. The checksums of these 9 archives therefore differ from Zenodo's.
 - The 22 papers published here first are not on Zenodo. Each of their archives was built from the package folder of the paper.
-- The archives of `16-circulant-frames` and `reading-openai-rh-and-bsd` were changed on 28 December 2026, after they were first public here. The README of each of these folders says what changed; the papers are unchanged.
-- The papers of `19-enstrophy-constant`, `24-parking-real-zeros`, `26-weyl-sum-closed-form` and `29-six-balls-second-moment` were changed on 29 December 2026 and 30 December 2026, after they were first public here. The README of each of these folders says what changed and names the commit that holds the version before.
+- The archives of `16-circulant-frames` and `reading-openai-rh-and-bsd` were changed on 28 December 2026, after they were first public here. The README of each of these folders says what changed; the papers were not changed then.
+- The papers of `16-circulant-frames`, `19-enstrophy-constant`, `20-anisotropic-lattice-gap`, `22-yang-mills-specification`, `24-parking-real-zeros`, `26-weyl-sum-closed-form` and `29-six-balls-second-moment` were changed on 29 December 2026 and 30 December 2026, after they were first public here. The README of each of these folders says what changed and names the commit that holds the version before.
+- The 5 corrected versions are not on Zenodo. Each of their archives was built from the package folder of the corrected paper. The folder of the upload that each corrects keeps its files, and its README has one new line, which points to the corrected version.
 - The 6 Lean proofs published here first are not on Zenodo. Each of their archives was built from the folder of the proof.
-- The archives of `lean-01-newman-phase-conjecture` and `lean-12-unit-interval-counterexample` were changed on 29 December 2026, after they were first public here. The README of each of these folders says what changed; no Lean file changed.
+- The archives of `lean-01-newman-phase-conjecture`, `lean-12-unit-interval-counterexample` and `lean-14-blake-typed-sequences` were changed on 29 December 2026 and 30 December 2026, after they were first public here. The README of each of these folders says what changed; no Lean file changed.
+- The description on the page of `lean-07-skew-descent` was changed on 30 December 2026, after it was first public here. The page says what changed; the archive is unchanged.
 - `CHECKSUMS.txt` lists every PDF and every archive with its SHA-256, its MD5 and its size, and says whether it is the same file as on Zenodo.
 
 ## License
@@ -94,6 +108,8 @@ The work packages hold the programs and data behind the results, so that results
 Creative Commons Attribution 4.0 International (CC BY 4.0), as on the Zenodo records: https://creativecommons.org/licenses/by/4.0/
 
 The papers published here first are under the same license. Files of other authors inside their archives keep their own terms: the README.txt at the top of the archive names them, and the README of the paper's folder says which they are. This concerns 16-circulant-frames, 22-yang-mills-specification, 29-six-balls-second-moment, reading-openai-rh-and-bsd. The files written for the archive of 22-yang-mills-specification are under other terms than the paper: the README.txt of the archive states them, and the README of the folder repeats them.
+
+The corrected versions are under the same license. Some files written for the archive of 07-skew-descent-corrected are under other terms than the paper: the README of the folder states them.
 
 The files in the archives of lean-01-newman-phase-conjecture, lean-05-hrt-dependent-shifts, lean-06-polyphase-barker, lean-07-skew-descent, lean-12-unit-interval-counterexample, lean-14-blake-typed-sequences are under other terms than the papers: the README.txt of the archive states them, and the README of the folder repeats them.
 

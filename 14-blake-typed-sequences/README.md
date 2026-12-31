@@ -3,6 +3,7 @@
 - Published on Zenodo on 2026-12-22
 - DOI of this version: [10.5281/zenodo.25540814](https://doi.org/10.5281/zenodo.25540814)
 - DOI of all versions: [10.5281/zenodo.25540813](https://doi.org/10.5281/zenodo.25540813)
+- A corrected version of this paper, version 2 of 30 December 2026, is in [`14-blake-typed-sequences-corrected`](../14-blake-typed-sequences-corrected/). It is published here first and is not on Zenodo. This folder keeps the copy of the upload as it was.
 - License: CC BY 4.0
 
 ## Files
