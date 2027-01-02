@@ -3,7 +3,7 @@
 - Version 3, published on Zenodo on 2026-12-22
 - DOI of this version: [10.5281/zenodo.25545859](https://doi.org/10.5281/zenodo.25545859)
 - DOI of all versions: [10.5281/zenodo.25422333](https://doi.org/10.5281/zenodo.25422333)
-- A corrected version of this paper, version 4 of 30 December 2026, is in [`07-skew-descent-corrected`](../07-skew-descent-corrected/). It is published here first and is not on Zenodo. This folder keeps the copy of the upload as it was.
+- A corrected version of this paper, version 5 of 1 January 2027, is in [`07-skew-descent-corrected`](../07-skew-descent-corrected/). It is published here first and is not on Zenodo. This folder keeps the copy of the upload as it was.
 - License: CC BY 4.0
 
 ## Files

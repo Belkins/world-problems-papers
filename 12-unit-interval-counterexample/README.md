@@ -3,6 +3,7 @@
 - Version 3, published on Zenodo on 2026-12-22
 - DOI of this version: [10.5281/zenodo.25540727](https://doi.org/10.5281/zenodo.25540727)
 - DOI of all versions: [10.5281/zenodo.25423570](https://doi.org/10.5281/zenodo.25423570)
+- A corrected version of this paper, version 4 of 30 December 2026, is in [`12-unit-interval-counterexample-corrected`](../12-unit-interval-counterexample-corrected/). It is published here first and is not on Zenodo. This folder keeps the copy of the upload as it was.
 - License: CC BY 4.0
 
 ## Files

@@ -3,6 +3,7 @@
 - Version 3, published on Zenodo on 2026-12-22
 - DOI of this version: [10.5281/zenodo.25540723](https://doi.org/10.5281/zenodo.25540723)
 - DOI of all versions: [10.5281/zenodo.25422385](https://doi.org/10.5281/zenodo.25422385)
+- A corrected version of this paper, version 4 of 30 December 2026, is in [`08-unit-interval-chains-corrected`](../08-unit-interval-chains-corrected/). It is published here first and is not on Zenodo. This folder keeps the copy of the upload as it was.
 - License: CC BY 4.0
 
 ## Files

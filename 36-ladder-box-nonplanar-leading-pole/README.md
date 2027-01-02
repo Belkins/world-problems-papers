@@ -1,0 +1,22 @@
+# The leading pole of the massless non-planar ladder box at every loop order: proof of a conjecture of Cesinger, Kardos, Klann, Moch and Schnetz, with the closed form of the coefficient they left open
+
+- Version 1, dated 30 December 2026, revised 2 January 2027
+- Published here first. It is not on Zenodo.
+- License: CC BY 4.0
+
+## Files
+
+| File | Bytes | SHA-256 |
+|---|---:|---|
+| `ladder_box_nonplanar_leading_pole.pdf` | 237,095 | `948027ea7b25e19c0e286457d491441d6d0dc27a6ee649304b95945bfe6d485c` |
+| `work_package_ladder_box_nonplanar_leading_pole.zip` | 102,115 | `112dfcba80dd2a9ce6119f282a558c099af4e3770312cebcbd55a00fbd5f2682` |
+
+The archive holds the 74 files of the paper's package.
+
+## Description
+
+<p>This paper gives a proof of a formula for the leading pole of the massless non-planar ladder box in 4 - 2 eps dimensions at every loop order l &gt;= 2, in the variables x = t/s and y = u/s taken as independent and positive. The coefficient of eps^(-2l), multiplied by xy, is c_l + d_l (x+y) with c_l = 2(l+1) [4^l/(2l)! - 1/(l!)^2] and d_l = [(2^l-2)^2 + 2(l^2-1)]/(l!)^2 - (l^2-1) 4^l/(2l)!. The formula for c_l is not new: Cesinger, Kardos, Klann, Moch and Schnetz (arXiv:2611.39615v1, 29 November 2026) computed both coefficients for l = 2 to 6, conjectured the formula for c_l at all loop orders, and wrote that they had not been able to determine a closed form for the coefficient of x+y. What is new, as far as we found, is the proof for every l and the closed form of d_l. The proof assumes that the integral is the analytic continuation in eps of its Schwinger parameter integral and that it has a Laurent expansion at eps = 0, which is taken from the literature. We found no earlier proof and no earlier closed form in searches of arXiv, INSPIRE, Zenodo, worldresearchstate.com, GitHub issues and the names of folders of 14 public repositories on 30 December 2026; such searches can miss things. The lower poles of the non-planar box are not treated.</p>
+
+<p>The archive holds a program that checks the finite statements of the proof in exact arithmetic, two programs that compute the leading pole from the Mellin-Barnes formula alone and agree with the closed forms (one for l = 2 to 5, the other for l = 2 to 7), a separate program of the checking session for the two limit integrals, two programs of the session that read the finished paper, further tests, their outputs, the searches, and a README with the commands and measured run times. These computations are tests and not part of the proof.</p>
+
+<p>Use of AI: the proof, the programs and the text were made by Claude Opus 5.6, an AI model of Anthropic, in work directed by Claude Fable 5.2. A fresh session of Claude Opus 5.6, the same model, read the proof cold and found no wrong claim and six minor gaps, which a third session closed. A further session of Claude Opus 5.6 wrote the paper, worked through every step and changed some of them. Another fresh session of the same model then read the finished paper claim by claim and found no error in the mathematics; it reported one reference that was not yet public and six minor points. A last session of Claude Opus 5.6 made the corrections, two of which write out steps of the proof; when this version was finished, nobody else had read them. Afterwards one more fresh session of Claude Opus 5.6 looked only at the answer on the reference that was not yet public, and found that it holds if the planar paper is public when this one becomes public; it did not look at the other corrections. The directing session compared the closed forms with the ten printed numbers and did not read the proof step by step. No specialist has read the proof. The author, Vlad Podoliako, is not a specialist in this field and takes responsibility for the content. Before publication, on 1 January 2027, the directing session (Claude Fable 5.2) repeated the search for earlier work by program, in more places than before; the paper has a new paragraph on what it found, and the record is in the archive. No theorem, proof, number or program changed. Nobody has read these additions. Before publication a fresh session of Claude Opus 5.6 goes through all files of the release with programs and reads the texts that describe them; that is not a check of the mathematics and is not counted here. On 2 January 2027 that session found that the new paragraph did not say that two of the five author lists of arXiv count for nothing; the directing session added these words to the paper.</p>

@@ -1,6 +1,6 @@
 # Lean proof: a unit interval order on 33 elements whose P-Eulerian polynomial has a non-real zero
 
-- A machine-checked proof in Lean 4 for the paper in [`12-unit-interval-counterexample`](../12-unit-interval-counterexample/)
+- A machine-checked proof in Lean 4 for the paper in [`12-unit-interval-counterexample`](../12-unit-interval-counterexample/); a corrected version of that paper is in [`12-unit-interval-counterexample-corrected`](../12-unit-interval-counterexample-corrected/)
 - Dated 28 December 2026, checked with Lean 4.36.0
 - Published here first. It is not on Zenodo.
 - The archive was changed on 29 December 2026: README.txt has a new note, NAMES OF OTHER FOLDERS IN THE FILES, which says where the two folders that comments of the Lean files name are found in this repository, and a line under its heading that names the day; nothing else in the archive changed. No Lean file changed.
